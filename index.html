@@ -1261,8 +1261,8 @@ code.k { font-family: var(--mono); font-size: 0.86em; color: var(--ink); backgro
    carries that timing mismatch.
    ============================================================ */
 const DEFAULT_NOMINAL = [
-  [0.073973, 3.10], [0.150685, 2.99], [0.227397, 3.05], [0.323288, 2.99], [0.4, 3.06], [0.476712, 3.06],
-  [0.572603, 3.03], [0.649315, 3.06], [0.745205, 3.09], [0.821918, 3.08], [0.89863, 3.07], [0.994521, 3.09],
+  [0.071233, 3.05], [0.147945, 3.03], [0.224658, 2.99], [0.320548, 2.98], [0.39726, 3.07], [0.473973, 3.05],
+  [0.569863, 3.05], [0.646575, 3.05], [0.742466, 3.08], [0.819178, 3.07], [0.89589, 3.08], [0.991781, 3.07],
   [2, 3.37], [3, 3.64], [4, 3.78], [5, 3.84], [7, 4.01], [10, 4.27],
   [15, 4.55]
 ];
@@ -1283,7 +1283,7 @@ const DEFAULT_REAL = [
  */
 const BUILTIN_PROV = {
   nominal: {
-    kind: "baked", label: "BOI zero-coupon curve + Makam", asOf: "2026-12-10",
+    kind: "baked", label: "BOI zero-coupon curve + Makam", asOf: "2026-12-11",
     parts: [
       "makam.xlsx · 1m–1y · daily · 2026-07-30",
       "shcd08_e.xls · 2y–15y · monthly avg · 2026-07-15"
@@ -1292,7 +1292,7 @@ const BUILTIN_PROV = {
       { key: "shcd08", label: "Government bond yields · nominal zero-coupon curve",
         file: "shcd08_e.xls", from: 2, to: 15, asOf: "2026-11-30" },
       { key: "makam", label: "Makam (T-bill) yields",
-        file: "makam · TASE t_bills (live)", from: 0.073973, to: 0.994521, asOf: "2026-12-10" }
+        file: "makam · TASE t_bills (live)", from: 0.071233, to: 0.991781, asOf: "2026-12-11" }
     ]
   },
   real: {
