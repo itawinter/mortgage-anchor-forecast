@@ -1263,12 +1263,12 @@ code.k { font-family: var(--mono); font-size: 0.86em; color: var(--ink); backgro
 const DEFAULT_NOMINAL = [
   [0.057534, 3.13], [0.134247, 3.07], [0.210959, 3.05], [0.306849, 3.03], [0.383562, 3.06], [0.460274, 3.04],
   [0.556164, 3.09], [0.632877, 3.09], [0.728767, 3.07], [0.805479, 3.08], [0.882192, 3.05], [0.978082, 3.08],
-  [2, 3.37], [3, 3.64], [4, 3.78], [5, 3.84], [7, 4.01], [10, 4.27],
-  [15, 4.55]
+  [2, 3.30], [3, 3.56], [4, 3.69], [5, 3.76], [7, 3.94], [10, 4.21],
+  [15, 4.50]
 ];
 const DEFAULT_REAL = [
-  [1, 1.29], [2, 1.51], [3, 1.72], [4, 1.85], [5, 1.93], [7, 2.09],
-  [10, 2.32], [15, 2.49], [20, 2.63]
+  [1, 1.29], [2, 1.58], [3, 1.78], [4, 1.89], [5, 1.96], [7, 2.09],
+  [10, 2.31], [15, 2.49], [20, 2.62]
 ];
 
 /**
@@ -1283,24 +1283,24 @@ const DEFAULT_REAL = [
  */
 const BUILTIN_PROV = {
   nominal: {
-    kind: "baked", label: "BOI zero-coupon curve + Makam", asOf: "2026-12-15",
+    kind: "baked", label: "BOI zero-coupon curve + Makam", asOf: "2026-12-16",
     parts: [
       "makam.xlsx · 1m–1y · daily · 2026-07-30",
       "shcd08_e.xls · 2y–15y · monthly avg · 2026-07-15"
     ],
     segs: [
       { key: "shcd08", label: "Government bond yields · nominal zero-coupon curve",
-        file: "shcd08_e.xls", from: 2, to: 15, asOf: "2026-11-30" },
+        file: "shcd08_e.xls", from: 2, to: 15, asOf: "2026-12-15" },
       { key: "makam", label: "Makam (T-bill) yields",
-        file: "makam · TASE t_bills (live)", from: 0.057534, to: 0.978082, asOf: "2026-12-15" }
+        file: "makam · TASE t_bills (live)", from: 0.057534, to: 0.978082, asOf: "2026-12-16" }
     ]
   },
   real: {
-    kind: "baked", label: "BOI real (Galil) zero-coupon curve", asOf: "2026-11-30",
+    kind: "baked", label: "BOI real (Galil) zero-coupon curve", asOf: "2026-12-15",
     parts: ["shcd07_e.xls · 1y–20y · monthly avg · 2026-07-15"],
     segs: [
       { key: "shcd07", label: "Government bond yields · CPI-linked (real) zero-coupon curve",
-        file: "shcd07_e.xls", from: 1, to: 20, asOf: "2026-11-30" }
+        file: "shcd07_e.xls", from: 1, to: 20, asOf: "2026-12-15" }
     ]
   }
 };

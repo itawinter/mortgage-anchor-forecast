@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-15",
-  "legAsOf": {"nominal":"2026-12-15","real":"2026-11-30"},
+  "asOf": "2026-12-16",
+  "legAsOf": {"nominal":"2026-12-16","real":"2026-12-15"},
   "source": "Bank of Israel",
   "sources": [
-    {"label":"shcd08_e.xls [nominal]","leg":"nominal","asOf":"2026-11-30","range":"1y..15y","points":8,"detail":"2026-11-30 / 2026-11-30 / Calendar","owns":[2,15],"ownsPoints":7},
-    {"label":"makam · TASE t_bills (live)","leg":"nominal","asOf":"2026-12-15","range":"0.057534y..0.978082y","points":12,"detail":null,"owns":[0.057534,0.978082],"ownsPoints":12},
-    {"label":"shcd07_e.xls [real]","leg":"real","asOf":"2026-11-30","range":"1y..20y","points":9,"detail":"2026-11-30 / 2026-11-30 / Calendar","owns":[1,20],"ownsPoints":9}
+    {"label":"shcd08_e.xls [nominal]","leg":"nominal","asOf":"2026-12-15","range":"1y..15y","points":8,"detail":"2026-12-15 / 2026-12-15 / CPI-dated","owns":[2,15],"ownsPoints":7},
+    {"label":"makam · TASE t_bills (live)","leg":"nominal","asOf":"2026-12-16","range":"0.057534y..0.978082y","points":12,"detail":null,"owns":[0.057534,0.978082],"ownsPoints":12},
+    {"label":"shcd07_e.xls [real]","leg":"real","asOf":"2026-12-15","range":"1y..20y","points":9,"detail":"2026-12-15 / 2026-12-15 / CPI-dated","owns":[1,20],"ownsPoints":9}
   ],
   "nominal": [
     [0.057534, 3.13],
@@ -20,23 +20,23 @@
     [0.805479, 3.08],
     [0.882192, 3.05],
     [0.978082, 3.08],
-    [2, 3.37],
-    [3, 3.64],
-    [4, 3.78],
-    [5, 3.84],
-    [7, 4.01],
-    [10, 4.27],
-    [15, 4.55]
+    [2, 3.30],
+    [3, 3.56],
+    [4, 3.69],
+    [5, 3.76],
+    [7, 3.94],
+    [10, 4.21],
+    [15, 4.50]
   ],
   "real": [
     [1, 1.29],
-    [2, 1.51],
-    [3, 1.72],
-    [4, 1.85],
-    [5, 1.93],
+    [2, 1.58],
+    [3, 1.78],
+    [4, 1.89],
+    [5, 1.96],
     [7, 2.09],
-    [10, 2.32],
+    [10, 2.31],
     [15, 2.49],
-    [20, 2.63]
+    [20, 2.62]
   ]
 }
